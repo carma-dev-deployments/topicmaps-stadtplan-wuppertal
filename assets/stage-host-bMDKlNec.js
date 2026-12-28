@@ -1,0 +1,1 @@
+var e=e=>{let t=e.getContainer();return t.parentElement??t};export{e as t};
