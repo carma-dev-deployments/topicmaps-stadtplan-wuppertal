@@ -1,0 +1,1 @@
+import{Za as e,ts as t}from"./index-C-e-gdwn.js";var n={x:791706.051,y:6664825.628},[r,i]=e([n.x,n.y]),a={longitude:r,latitude:i},o=(e,n,r)=>{let a=1/Math.cos(t(i));return[e*a,n,r*a]},s=(t,r)=>{let[i,a]=e([n.x+t,n.y-r]);return[i,a]};export{o as i,a as n,s as r,n as t};
