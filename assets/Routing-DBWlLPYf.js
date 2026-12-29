@@ -1,0 +1,1 @@
+export{T as Routing}from"./AddonHost-BZ7NbFuN.js";
