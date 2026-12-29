@@ -1,0 +1,1 @@
+export{T as Routing}from"./AddonHost-4c1eLxMa.js";
