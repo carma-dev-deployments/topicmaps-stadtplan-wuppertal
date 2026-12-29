@@ -1,1 +1,0 @@
-import{Io as e}from"./index-0Omw5JiX.js";var t=`isAdminMode`,n=()=>!!e()[t];export{n as t};
