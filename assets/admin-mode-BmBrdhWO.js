@@ -1,1 +1,0 @@
-import{No as e}from"./index-C-e-gdwn.js";var t=`isAdminMode`,n=()=>!!e()[t];export{n as t};
