@@ -1,1 +1,0 @@
-import{Vo as e}from"./index-DavysULU.js";var t=`isAdminMode`,n=()=>!!e()[t];export{n as t};
