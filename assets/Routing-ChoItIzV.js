@@ -1,0 +1,1 @@
+export{T as Routing}from"./AddonHost-CbwubuYD.js";
