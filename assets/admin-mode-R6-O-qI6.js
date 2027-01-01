@@ -1,0 +1,1 @@
+import{Vo as e}from"./index-DMDlbY7k.js";var t=`isAdminMode`,n=()=>!!e()[t];export{n as t};

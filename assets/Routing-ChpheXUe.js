@@ -1,1 +1,0 @@
-export{T as Routing}from"./AddonHost-CGkPX5Ic.js";

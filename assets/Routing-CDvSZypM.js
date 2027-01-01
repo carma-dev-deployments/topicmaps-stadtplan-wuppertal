@@ -1,0 +1,1 @@
+export{T as Routing}from"./AddonHost-BBF3a_vl.js";
